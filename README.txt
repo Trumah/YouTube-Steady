@@ -1,11 +1,22 @@
 Video Stabilizer public distribution
 
-The complete corresponding source is in Video-Stabilizer-3.0.11-source.zip.
+The complete corresponding source is in Video-Stabilizer-3.0.64-source.zip.
 Extract that archive for the extension source, build scripts, translations,
 native reference tests and public validation reports. The GPL license and
 third-party notices are included in both packages.
 
-Video Stabilizer 3.0.11
+Video Stabilizer 3.0.64 — desktop Chrome
+
+Enable saves only its switch. Apply saves the confirmed settings. A tab
+with older settings can toggle stabilization without replacing a newer
+Apply. The next video or reload uses the most recent saved choices.
+Defaults include Q20%, S35%, automatic parameter tuning and 1.00x zoom.
+Automatic strength is a separate option and starts off. It now recognizes
+normal alternating sample intervals, including 60 fps input at 24 fps output.
+The source grid and crop follow the actual rotation and scale.
+
+Updating the same extension keeps playback settings. A fresh install with a
+different extension identifier uses a separate set of settings.
 
 3.0.11 system defaults
   Sampling Q and regional search S now default to 20% on first use and when

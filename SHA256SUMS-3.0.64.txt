@@ -1,0 +1,2 @@
+2441ee43c93b83371fcdf177cb7c88ec7dfa2ae9e7ee359ff4ebb8548441c5d8  Video-Stabilizer-3.0.64.zip
+95fe328a6117f4b9b18dbb16a0da80fffd9eccf6f73254a20550274a8c8b35fd  Video-Stabilizer-3.0.64-source.zip

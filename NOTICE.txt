@@ -1,5 +1,5 @@
-Video Stabilizer 2.9.3 — local browser port of DePan
-Modified and assembled 2026-11-05. Distributed under GNU GPL version 2
+Video Stabilizer — cross-platform browser port of DePan
+Modified and assembled 2026-11-15. Distributed under GNU GPL version 2
 or, at your option, any later version. See LICENSE.txt.
 
 DePan / DePanEstimate
@@ -30,7 +30,7 @@ FFTW 3.3.10, single precision, statically linked
   SHA256 56c932549852cddcfafdab3820b0200c7742675be92179e59e6215b340e26467
   GNU GPL version 2 or later; original copyright is in FFTW-COPYRIGHT.txt.
   Complete unmodified upstream source archive is supplied in the matching
-  Video-Stabilizer-2.9.3-source.zip under src/vendor/fftw.
+  version-matched source ZIP under src/vendor/fftw.
 
 Emscripten 6.0.13 generated runtime / toolchain
   https://github.com/emscripten-core/emscripten
@@ -40,8 +40,10 @@ Emscripten 6.0.13 generated runtime / toolchain
 The matching source ZIP contains all project source, original algorithm
 excerpts, FFTW source, build scripts/instructions, deterministic test inputs
 and validation records. See README-build.txt for an offline FFTW build.
+Optional synchronized lookahead uses a muted browser decoder for the same
+video. The original player supplies audio and runs the playback clock.
 No remote executable code, telemetry, Native Messaging host, native installer,
-extra decoder, or desktop shortcut is used by the extension.
+separate codec installation, or desktop shortcut is used by the extension.
 
 
 2.5.1: content-script invalidation cleanup, inline player SVG and byte-based
@@ -78,3 +80,8 @@ region status uses separate fills/dots. Settings and native core unchanged.
 2.9.3: unchanged local WASM bytes are delivered as a packaged content-script
   data file. Browser startup, retry and seek do not fetch an extension URL.
   The raw WASM remains included for source verification and Node tests.
+
+3.0.0: shared browser APIs, mobile YouTube UI, native presentation recovery,
+  and detection of whole-second VideoFrame timestamp defects. The existing
+  DePan/FFTW WASM and C++ algorithm are unchanged. See CROSS_PLATFORM_PLAN.md
+  in the corresponding source for platform validation and release limits.

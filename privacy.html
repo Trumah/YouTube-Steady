@@ -12,47 +12,47 @@
   <header><a class="brand" href="index.html"><img src="icon.svg" width="36" height="36" alt="">Video Stabilizer</a><nav aria-label="Languages"><a href="#english">English</a><a href="#chinese" lang="zh-Hant">繁體中文</a></nav></header>
   <main>
     <article id="english" lang="en">
-      <p class="eyebrow">PRIVACY POLICY · UPDATED NOVEMBER 17, 2026</p>
+      <p class="eyebrow">PRIVACY POLICY · UPDATED DECEMBER 15, 2026</p>
       <h1>Your video stays on your device.</h1>
-      <p class="lead">Video Stabilizer reduces camera shake during YouTube playback in desktop Google Chrome. Its stabilization runs locally. The extension does not send video frames, video URLs, viewing history or settings to the developer or to a processing server.</p>
+      <p class="lead">Video Stabilizer reduces camera shake during YouTube playback in desktop Google Chrome. Its stabilization runs locally. The extension does not send video frames, video URLs, viewing history or stabilization settings to the developer or to a processing server.</p>
       <h2>What the extension handles</h2>
       <ul>
         <li><strong>Video content:</strong> it reads frames from the YouTube video currently being played, estimates movement and draws the stabilized result. Frames, motion estimates and performance readings are held temporarily in memory for this feature; the extension does not record the video or save these frames to disk.</li>
-        <li><strong>The current YouTube page:</strong> it checks the current page address and video identifier to find supported playback and restart the processing session when the video changes. This is temporary local handling, not a stored browsing-history log. It does not access other sites or Chrome's browsing-history database.</li>
+        <li><strong>The current YouTube page:</strong> it checks the current page address and video identifier to find supported playback and restart the processing session when the video changes. This is temporary local handling, not a stored browsing-history log. Content scripts are limited to YouTube pages.</li>
         <li><strong>Your preferences:</strong> language, icon visibility and position, last confirmed stabilization settings, and a separately restored personal default are saved in <code>chrome.storage.local</code> on your device. They are not synchronized by the extension or sent to the developer.</li>
       </ul>
       <h2>Permissions and packaged code</h2>
-      <p>The <code>storage</code> permission saves the preferences above. Version 3.0.11 limits content-script access to <code>https://www.youtube.com/*</code> and <code>https://m.youtube.com/*</code>. The extension uses both YouTube hosts to read the current video and display its controls and stabilized output. Earlier store versions use only <code>www.youtube.com</code>. Stabilization and optional WebGPU motion interpolation run on the device using packaged code.</p>
+      <p>The <code>storage</code> permission saves the preferences above. Version 3.0.64 limits content-script access to <code>https://www.youtube.com/*</code> and <code>https://m.youtube.com/*</code>. The extension uses both YouTube hosts to read the current video and display its controls and stabilized output. Store versions before mobile-layout support used only <code>www.youtube.com</code>. Stabilization and optional WebGPU motion interpolation run on the device using packaged code.</p>
       <h2>Collection, sharing and advertising</h2>
-      <p>The developer receives no user data from the extension. It includes no analytics, telemetry, advertising or tracking SDK. It does not sell or share user data, build advertising profiles, or use data for credit or lending decisions. It does not read passwords, authentication cookies, payment details, personal messages or precise location.</p>
+      <p>The developer receives no user data from the extension. It includes no analytics, telemetry, advertising or tracking SDK. It does not sell user data, build advertising profiles, or use data for credit or lending decisions. It does not read passwords, authentication cookies, payment details, personal messages or precise location.</p>
       <h2>Your controls and retention</h2>
-      <p>Turn off Enable to return to the original video and stop frame processing. Closing the video page ends that page's processing session. Saved preferences remain locally until changed, cleared through Chrome's extension-data controls, or removed with the extension. The extension does not keep a separate server-side account or backup.</p>
+      <p>Turn off Enable to return to the original video and stop frame processing. To let you enable lookahead during playback, the tab can still keep stream initialization data and up to 8 MiB of recent compressed video in memory. Closing the video page ends that page's processing session. Saved preferences remain locally until changed, cleared through Chrome's extension-data controls, or removed with the extension. The extension does not keep a separate server-side account or backup.</p>
       <h2>External services and optional support</h2>
       <p>YouTube playback and Chrome Web Store installation, updates and reviews are provided by Google under Google's policies. This website and the source repository are hosted by GitHub, which may receive ordinary web-request information when you visit. Choosing the optional one-time support link opens PayPal; PayPal handles any information you provide there under its own policies. The extension does not handle payment credentials, create subscriptions, or unlock features in exchange for payment.</p>
       <h2>Questions and changes</h2>
-      <p>This policy covers the Chrome releases through version 3.0.11. Contact the developer through <a href="https://github.com/Trumah/YouTube-Steady/issues" rel="noreferrer">the project's public issue tracker</a>. Keep account details and other sensitive information out of public reports.</p>
+      <p>This policy covers Video Stabilizer 3.0.64 for desktop Chrome. Contact the developer through <a href="https://github.com/Trumah/YouTube-Steady/issues" rel="noreferrer">the project's public issue tracker</a>. Keep account details and other sensitive information out of public reports.</p>
       <p class="note">Video Stabilizer is an independent open-source project, not affiliated with YouTube, Google, GitHub or PayPal.</p>
     </article>
     <article id="chinese" lang="zh-Hant">
-      <p class="eyebrow">隱私政策 · 更新日期：2026 年 11 月 17 日</p>
+      <p class="eyebrow">隱私政策 · 更新日期：2026 年 12 月 15 日</p>
       <h1>影片在你的裝置上處理。</h1>
-      <p class="lead">Video Stabilizer 在桌面版 Google Chrome 的 YouTube 播放器中減少畫面晃動。防震運算完全在本機進行；擴充功能不會把影片影格、影片網址、觀看紀錄或設定傳送給開發者或處理伺服器。</p>
+      <p class="lead">Video Stabilizer 在桌面版 Google Chrome 的 YouTube 播放器中減少畫面晃動。防震運算完全在本機進行；擴充功能不會把影片影格、影片網址、觀看紀錄或防震設定傳送給開發者或處理伺服器。</p>
       <h2>擴充功能會處理的資料</h2>
       <ul>
         <li><strong>影片內容：</strong>讀取目前 YouTube 影片的影格，估計位移並繪出防震結果。影格、位移估計及效能數據僅暫存在記憶體中供這項功能使用；擴充功能不會錄製影片，也不會將這些影格存入磁碟。</li>
-        <li><strong>目前的 YouTube 頁面：</strong>查看目前頁面網址及影片識別碼，以辨識支援的播放頁面，並在換片時重新建立處理工作。這些資料僅在本機暫時使用，不會建立瀏覽紀錄；擴充功能不會存取其他網站或 Chrome 的瀏覽紀錄資料庫。</li>
+        <li><strong>目前的 YouTube 頁面：</strong>查看目前頁面網址及影片識別碼，以辨識支援的播放頁面，並在換片時重新建立處理工作。這些資料僅在本機暫時使用，不會建立瀏覽紀錄；內容腳本僅在 YouTube 頁面執行。</li>
         <li><strong>個人偏好：</strong>語言、圖示顯示與位置、最後確認套用的防震設定，以及一組可另行還原的個人預設，會儲存在裝置上的 <code>chrome.storage.local</code>。擴充功能不會將它們同步或傳送給開發者。</li>
       </ul>
       <h2>權限與隨附程式</h2>
-      <p><code>storage</code> 權限用來儲存上述偏好。3.0.11 的內容腳本僅能在 <code>https://www.youtube.com/*</code> 與 <code>https://m.youtube.com/*</code> 執行，以讀取目前影片、顯示操作介面及繪出防震結果。先前的商店版本只使用 <code>www.youtube.com</code>。防震與選用的 WebGPU 動態補幀都以隨附程式在裝置上運算。</p>
+      <p><code>storage</code> 權限用來儲存上述偏好。3.0.64 的內容腳本僅能在 <code>https://www.youtube.com/*</code> 與 <code>https://m.youtube.com/*</code> 執行，以讀取目前影片、顯示操作介面及繪出防震結果。支援行動版網頁前，商店版本只使用 <code>www.youtube.com</code>。防震與選用的 WebGPU 動態補幀都以隨附程式在裝置上運算。</p>
       <h2>蒐集、分享與廣告</h2>
-      <p>開發者不會從擴充功能收到使用者資料。擴充功能沒有分析追蹤、遙測、廣告或追蹤用 SDK；不販售或分享使用者資料、不建立廣告輪廓，也不將資料用於信用或貸款判斷。它不會讀取密碼、登入 Cookie、付款資料、私人訊息或精確位置。</p>
+      <p>開發者不會從擴充功能收到使用者資料。擴充功能沒有分析追蹤、遙測、廣告或追蹤用 SDK；不販售使用者資料、不建立廣告輪廓，也不將資料用於信用或貸款判斷。它不會讀取密碼、登入 Cookie、付款資料、私人訊息或精確位置。</p>
       <h2>控制方式與保存期限</h2>
-      <p>關閉 Enable 即可回到原圖並停止影格處理；關閉影片頁面會結束該頁面的處理工作。已儲存偏好會保留在本機，直到你修改、透過 Chrome 清除擴充功能資料，或移除擴充功能。擴充功能沒有另外建立伺服器帳戶或備份。</p>
+      <p>關閉「啟用」即可回到原圖並停止影格處理。為了能在播放途中啟用預讀，分頁記憶體仍可保留串流初始化資料及最近最多 8 MiB 的壓縮影片片段。關閉影片頁面會結束該頁面的處理工作。已儲存偏好會保留在本機，直到你修改、透過 Chrome 清除擴充功能資料，或移除擴充功能。擴充功能沒有另外建立伺服器帳戶或備份。</p>
       <h2>外部服務與自願贊助</h2>
       <p>YouTube 播放及 Chrome Web Store 的安裝、更新與評論由 Google 提供，適用 Google 的政策。網站與原始碼儲存庫由 GitHub 託管，造訪時 GitHub 可能收到一般網頁請求資訊。按下自願單次贊助連結才會開啟 PayPal；你在 PayPal 提供的資料由 PayPal 依其政策處理。擴充功能不處理付款憑證、不建立訂閱，也不以付款解鎖功能。</p>
       <h2>聯絡與政策更新</h2>
-      <p>本政策涵蓋截至 3.0.11 的 Chrome 版本。可透過<a href="https://github.com/Trumah/YouTube-Steady/issues" rel="noreferrer">專案的公開問題回報頁</a>聯絡開發者。請將帳戶資訊與其他敏感資料留在公開回報之外。</p>
+      <p>本政策適用於桌面 Chrome 的 Video Stabilizer 3.0.64。可透過<a href="https://github.com/Trumah/YouTube-Steady/issues" rel="noreferrer">專案的公開問題回報頁</a>聯絡開發者。請將帳戶資訊與其他敏感資料留在公開回報之外。</p>
       <p class="note">Video Stabilizer 是獨立開源專案，與 YouTube、Google、GitHub 或 PayPal 沒有隸屬關係。</p>
     </article>
   </main>
